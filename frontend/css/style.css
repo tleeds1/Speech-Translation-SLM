@@ -285,6 +285,13 @@ header h1 {
     letter-spacing: 1px;
 }
 
+.result-box h3 .edit-hint {
+    font-size: 0.75rem;
+    color: var(--secondary);
+    text-transform: none;
+    font-weight: normal;
+}
+
 .result-content {
     min-height: 100px;
     max-height: 300px;

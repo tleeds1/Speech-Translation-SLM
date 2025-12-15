@@ -77,13 +77,26 @@ if (elements.stopRecord) {
     elements.stopRecord.addEventListener('click', stopRecording);
 }
 if (elements.rtTts) {
-    elements.rtTts.addEventListener('click', () => playTTS(lastTranslatedText, elements.rtTrgLang.value));
+    elements.rtTts.addEventListener('click', () => playTTS(elements.rtTranslated.value, elements.rtTrgLang.value));
 }
 if (elements.rtPlayback) {
     elements.rtPlayback.addEventListener('click', playRecording);
 }
 if (elements.rtDownload) {
     elements.rtDownload.addEventListener('click', downloadRecording);
+}
+
+// Re-translate button for post-edit
+const rtRetranslate = document.getElementById('rt-retranslate');
+if (rtRetranslate) {
+    rtRetranslate.addEventListener('click', retranslateText);
+}
+
+// Enable re-translate when original text is edited
+if (elements.rtOriginal) {
+    elements.rtOriginal.addEventListener('input', () => {
+        if (rtRetranslate) rtRetranslate.disabled = !elements.rtOriginal.value.trim();
+    });
 }
 
 async function startRecording() {
@@ -162,11 +175,12 @@ async function processFullRecording(audioBlob) {
         const data = await response.json();
 
         if (data.type === 'result' && data.original_text) {
-            elements.rtOriginal.textContent = data.original_text;
-            elements.rtTranslated.textContent = data.translated_text;
+            elements.rtOriginal.value = data.original_text;
+            elements.rtTranslated.value = data.translated_text;
             lastTranslatedText = data.translated_text;
             if (elements.rtTts) elements.rtTts.disabled = false;
-            setStatus(elements.rtStatus, '✅ Translation complete!', 'success');
+            if (rtRetranslate) rtRetranslate.disabled = false;
+            setStatus(elements.rtStatus, '✅ Translation complete! You can edit and re-translate.', 'success');
         } else if (data.type === 'empty') {
             setStatus(elements.rtStatus, '⚠️ No speech detected. Try speaking louder or longer.', 'warning');
         } else if (data.type === 'error') {
@@ -176,6 +190,42 @@ async function processFullRecording(audioBlob) {
     } catch (error) {
         console.error('Processing error:', error);
         setStatus(elements.rtStatus, '❌ Error: ' + error.message, 'error');
+    }
+}
+
+async function retranslateText() {
+    const text = elements.rtOriginal.value.trim();
+    if (!text) return;
+
+    setStatus(elements.rtStatus, '⏳ Re-translating...', 'processing');
+    if (rtRetranslate) rtRetranslate.disabled = true;
+
+    try {
+        const response = await fetch(`${API_BASE}/api/translate/text`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                text: text,
+                src_lang: elements.rtSrcLang.value,
+                trg_lang: elements.rtTrgLang.value
+            })
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            elements.rtTranslated.value = data.translated_text;
+            lastTranslatedText = data.translated_text;
+            if (elements.rtTts) elements.rtTts.disabled = false;
+            setStatus(elements.rtStatus, '✅ Re-translation complete!', 'success');
+        } else {
+            throw new Error(data.detail || 'Translation failed');
+        }
+    } catch (error) {
+        console.error('Re-translate error:', error);
+        setStatus(elements.rtStatus, '❌ Error: ' + error.message, 'error');
+    } finally {
+        if (rtRetranslate) rtRetranslate.disabled = false;
     }
 }
 

@@ -62,12 +62,17 @@
 
                     <div class="results-grid">
                         <div class="result-box">
-                            <h3>Original Text</h3>
-                            <div id="rt-original" class="result-content"></div>
+                            <h3>Original Text <span class="edit-hint">(editable)</span></h3>
+                            <textarea id="rt-original" class="result-textarea"
+                                placeholder="Transcribed text will appear here..."></textarea>
+                            <button id="rt-retranslate" class="btn btn-primary" disabled>
+                                🔄 Re-translate
+                            </button>
                         </div>
                         <div class="result-box">
-                            <h3>Translated Text</h3>
-                            <div id="rt-translated" class="result-content"></div>
+                            <h3>Translated Text <span class="edit-hint">(editable)</span></h3>
+                            <textarea id="rt-translated" class="result-textarea"
+                                placeholder="Translation will appear here..."></textarea>
                             <div class="button-group">
                                 <button id="rt-tts" class="btn btn-secondary" disabled>
                                     🔊 Listen Translation

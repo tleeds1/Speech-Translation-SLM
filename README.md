@@ -1,4 +1,4 @@
-# 🎙️ Speech Translation SLM
+# Speech Translation SLM
 
 > **Real-time Speech Translation using Small Language Models**
 
@@ -9,15 +9,32 @@ A lightweight, end-to-end speech translation pipeline that converts spoken audio
 ![Whisper](https://img.shields.io/badge/ASR-Whisper--base-orange)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## ✨ Features
+## Features
 
-- 🎤 **Real-time Speech Recording** - Record from microphone and get instant translation
-- 📁 **Audio File Translation** - Upload MP3, WAV, M4A, FLAC files for batch processing
-- 📝 **SRT Subtitle Translation** - Translate subtitle files while preserving timestamps
-- 🔊 **Text-to-Speech** - Listen to translated text using natural-sounding voices
-- 🌐 **Multi-language Support** - English ↔ Vietnamese ↔ Japanese
+- **Real-time Speech Recording** - Record from microphone and get instant translation
+- **Audio File Translation** - Upload MP3, WAV, M4A, FLAC files for batch processing
+- **SRT Subtitle Translation** - Translate subtitle files while preserving timestamps
+- **Text-to-Speech** - Listen to translated text using natural-sounding voices
+- **Multi-language Support** - English ↔ Vietnamese ↔ Japanese
 
-## 🏗️ Architecture
+## Screenshots
+
+### Real-time Speech Translation
+Record from microphone, transcribe with ASR, translate, and edit results with post-editing support.
+
+![Real-time Translation](imgs/option1.png)
+
+### Audio File Translation
+Upload audio files (MP3, WAV, M4A, FLAC) for batch processing with SRT subtitle generation.
+
+![File Translation](imgs/option2.png)
+
+### SRT Subtitle Translation
+Translate existing SRT subtitle files while preserving timestamps.
+
+![SRT Translation](imgs/option3.png)
+
+## Architecture
 
 ```
 ┌─────────────┐     ┌─────────────┐     ┌─────────────┐     ┌─────────────┐
@@ -34,7 +51,7 @@ A lightweight, end-to-end speech translation pipeline that converts spoken audio
 | 3 | Translation | Helsinki-NLP/opus-mt-* |
 | 4 | Web Interface | FastAPI + HTML/JS |
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Installation
 
@@ -69,7 +86,7 @@ python src/main_stage2.py --input audio.mp3 --lang en
 python src/main_stage3.py --input output/transcription_result.json --src en --trg vi
 ```
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Speech_translation_SLM/
@@ -84,7 +101,7 @@ Speech_translation_SLM/
 └── requirements.txt
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Supported Languages
 
@@ -99,17 +116,17 @@ Speech_translation_SLM/
 - **ASR**: `whisper-tiny`, `whisper-base` (default), `whisper-small`
 - **Translation**: Helsinki-NLP models with pivot translation for unsupported pairs
 
-## 📋 Requirements
+## Requirements
 
 - Python 3.10+
 - CUDA-compatible GPU (recommended)
 - FFmpeg (for audio processing)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
