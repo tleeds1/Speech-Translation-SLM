@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech Translation SLM</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🎙️ Speech Translation SLM</h1>
+            <p class="subtitle">Real-time Speech Translation with ASR + Translation + TTS</p>
+        </header>
+
+        <!-- Tab Navigation -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="realtime">🎤 Real-time</button>
+            <button class="tab-btn" data-tab="file">📁 File Upload</button>
+            <button class="tab-btn" data-tab="srt">📝 SRT Translate</button>
+        </nav>
+
+        <!-- Tab Content -->
+        <div class="tab-content">
+            <!-- Real-time Translation -->
+            <div id="realtime" class="tab-pane active">
+                <div class="card">
+                    <h2>Real-time Speech Translation</h2>
+
+                    <div class="language-select">
+                        <div class="lang-group">
+                            <label>From:</label>
+                            <select id="rt-src-lang">
+                                <option value="en">English</option>
+                                <option value="vi">Vietnamese</option>
+                                <option value="ja">Japanese</option>
+                            </select>
+                        </div>
+                        <span class="arrow">→</span>
+                        <div class="lang-group">
+                            <label>To:</label>
+                            <select id="rt-trg-lang">
+                                <option value="vi" selected>Vietnamese</option>
+                                <option value="en">English</option>
+                                <option value="ja">Japanese</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="record-controls">
+                        <button id="start-record" class="btn btn-primary btn-large">
+                            🎤 Start Recording
+                        </button>
+                        <button id="stop-record" class="btn btn-danger btn-large" disabled>
+                            ⏹️ Stop Recording
+                        </button>
+                    </div>
+
+                    <div class="status" id="rt-status">Ready</div>
+
+                    <div class="results-grid">
+                        <div class="result-box">
+                            <h3>Original Text</h3>
+                            <div id="rt-original" class="result-content"></div>
+                        </div>
+                        <div class="result-box">
+                            <h3>Translated Text</h3>
+                            <div id="rt-translated" class="result-content"></div>
+                            <div class="button-group">
+                                <button id="rt-tts" class="btn btn-secondary" disabled>
+                                    🔊 Listen Translation
+                                </button>
+                                <button id="rt-playback" class="btn btn-secondary" disabled>
+                                    ▶️ Play Recording
+                                </button>
+                                <button id="rt-download" class="btn btn-secondary" disabled>
+                                    📥 Download Recording
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- File Upload Translation -->
+            <div id="file" class="tab-pane">
+                <div class="card">
+                    <h2>Audio File Translation</h2>
+
+                    <div class="language-select">
+                        <div class="lang-group">
+                            <label>From:</label>
+                            <select id="file-src-lang">
+                                <option value="en">English</option>
+                                <option value="vi">Vietnamese</option>
+                                <option value="ja">Japanese</option>
+                            </select>
+                        </div>
+                        <span class="arrow">→</span>
+                        <div class="lang-group">
+                            <label>To:</label>
+                            <select id="file-trg-lang">
+                                <option value="vi" selected>Vietnamese</option>
+                                <option value="en">English</option>
+                                <option value="ja">Japanese</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="upload-zone" id="upload-zone">
+                        <input type="file" id="audio-file" accept=".mp3,.wav,.m4a,.flac,.ogg" hidden>
+                        <div class="upload-icon">📁</div>
+                        <p>Click or drag audio file here</p>
+                        <p class="small">Supports: MP3, WAV, M4A, FLAC, OGG</p>
+                    </div>
+
+                    <div class="options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="generate-srt">
+                            Generate SRT subtitles
+                        </label>
+                    </div>
+
+                    <button id="translate-file" class="btn btn-primary" disabled>
+                        🔄 Translate
+                    </button>
+
+                    <div class="status" id="file-status"></div>
+
+                    <div class="results-grid">
+                        <div class="result-box">
+                            <h3>Original Text</h3>
+                            <div id="file-original" class="result-content"></div>
+                        </div>
+                        <div class="result-box">
+                            <h3>Translated Text</h3>
+                            <div id="file-translated" class="result-content"></div>
+                            <div class="button-group">
+                                <button id="file-tts" class="btn btn-secondary" disabled>
+                                    🔊 Listen
+                                </button>
+                                <button id="download-srt" class="btn btn-secondary" disabled>
+                                    📥 Download SRT
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SRT Translation -->
+            <div id="srt" class="tab-pane">
+                <div class="card">
+                    <h2>SRT Subtitle Translation</h2>
+
+                    <div class="language-select">
+                        <div class="lang-group">
+                            <label>From:</label>
+                            <select id="srt-src-lang">
+                                <option value="en">English</option>
+                                <option value="vi">Vietnamese</option>
+                                <option value="ja">Japanese</option>
+                            </select>
+                        </div>
+                        <span class="arrow">→</span>
+                        <div class="lang-group">
+                            <label>To:</label>
+                            <select id="srt-trg-lang">
+                                <option value="vi" selected>Vietnamese</option>
+                                <option value="en">English</option>
+                                <option value="ja">Japanese</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="upload-zone" id="srt-upload-zone">
+                        <input type="file" id="srt-file" accept=".srt" hidden>
+                        <div class="upload-icon">📝</div>
+                        <p>Click or drag SRT file here</p>
+                    </div>
+
+                    <button id="translate-srt" class="btn btn-primary" disabled>
+                        🔄 Translate SRT
+                    </button>
+
+                    <div class="status" id="srt-status"></div>
+
+                    <div class="result-box full-width">
+                        <h3>Translated SRT</h3>
+                        <textarea id="srt-result" class="result-textarea" readonly></textarea>
+                        <button id="download-translated-srt" class="btn btn-secondary" disabled>
+                            📥 Download Translated SRT
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Speech Translation SLM - Powered by Whisper + Helsinki-NLP + Edge-TTS</p>
+        </footer>
+    </div>
+
+    <!-- Audio Player (hidden) -->
+    <audio id="audio-player" hidden></audio>
+
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

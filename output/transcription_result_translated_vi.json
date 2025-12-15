@@ -1,0 +1,336 @@
+{
+  "original_text": "This is really a two-hour presentation I give to high school students cut down to three minutes. And it all started one day on a plane on my way to Ted seven years ago. And in the seat next to me was a high school student, a teenager, and she came from a really poor family. And she wanted to make something of her life. And she asked me a simple little question. She said, what leads to success? And I felt really badly because I couldn't give her a good answer. So I get off the plane and I come to Ted. And I think, geez, I'm in the middle of a room of successful people. So why don't I ask them what helped them succeed and pass it on to kids? So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money. Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway. Work, Rupert Murdoch said to me, it's all hard work. Nothing comes easily, but I have a lot of fun. Did he say fun, Rupert? Yes. Tests just do have fun working and they work hard. I figured they're not workaholics, they're work of frolics. Good. Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push. You've got to push through shyness and self-doubt. Goldie Hahn says, I always had self-doubts. I wasn't good enough, I wasn't smart enough. I didn't think I'd make it. Now, it's not always easy to push yourself, and that's why they invented mothers. Frank Geary. Frank Geary said to me, my mother pushed me. Serve. Sure, when Newland says it was a privilege to serve as a doctor. Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself. You've got to serve others something of value, because that's the way people really get rich. Ideas. Tedster Bill Gates says, I had an idea. Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas. It's just doing some very simple things. And I give lots of evidence. Persist. Joe Krauss says persistence is the number one reason for our success. You got to persist through failure. You got to persist through crap, which of course means criticism, rejection, assholes, and pressure. So the big answer to this question is simple. Pay 4, 000 bucks and come to TED. Or failing that, do the eight things, and trust me, these are the big eight things that lead to success. Thank you, Tedsters, for all your interview.",
+  "translated_text": "Tôi đã cố gắng hết sức để làm việc với cô ấy, và cô ấy đã làm được điều gì đó.",
+  "source_language": "en",
+  "target_language": "vi",
+  "input_file": "test/test1.mp3",
+  "chunks": [
+    {
+      "timestamp": [
+        0.0,
+        30.0
+      ],
+      "original_text": "This is really a two-hour presentation I give to high school students cut down to three minutes.",
+      "translated_text": "Đây thực sự là một bài thuyết trình dài 2 tiếng tôi dành cho học sinh trung học giảm xuống còn 3 phút."
+    },
+    {
+      "timestamp": [
+        30.0,
+        33.76
+      ],
+      "original_text": "And it all started one day on a plane on my way to Ted seven years ago.",
+      "translated_text": "Và tất cả bắt đầu một ngày trên máy bay trên đường đến Ted 7 năm trước."
+    },
+    {
+      "timestamp": [
+        33.76,
+        40.48
+      ],
+      "original_text": "And in the seat next to me was a high school student, a teenager, and she came from a really poor family.",
+      "translated_text": "Và ở ghế kế bên tôi là một sinh viên trung học, một thiếu niên, và cô ấy xuất thân từ một gia đình nghèo."
+    },
+    {
+      "timestamp": [
+        40.48,
+        43.0
+      ],
+      "original_text": "And she wanted to make something of her life.",
+      "translated_text": "Và cô ấy muốn tạo ra một cái gì đó trong cuộc sống của cô ấy."
+    },
+    {
+      "timestamp": [
+        43.0,
+        46.8
+      ],
+      "original_text": "And she asked me a simple little question. She said, what leads to success?",
+      "translated_text": "Và cô ấy hỏi tôi một câu hỏi đơn giản, cô ấy hỏi, điều gì dẫn đến thành công?"
+    },
+    {
+      "timestamp": [
+        46.8,
+        50.4
+      ],
+      "original_text": "And I felt really badly because I couldn't give her a good answer.",
+      "translated_text": "Và tôi cảm thấy rất buồn vì tôi không thể cho cô ấy một câu trả lời hay."
+    },
+    {
+      "timestamp": [
+        50.4,
+        52.6
+      ],
+      "original_text": "So I get off the plane and I come to Ted.",
+      "translated_text": "Nên tôi xuống máy bay và đến chỗ Ted."
+    },
+    {
+      "timestamp": [
+        52.6,
+        56.6
+      ],
+      "original_text": "And I think, geez, I'm in the middle of a room of successful people.",
+      "translated_text": "Và tôi nghĩ rằng, tôi đang ở giữa một căn phòng của những người thành công."
+    },
+    {
+      "timestamp": [
+        56.6,
+        61.4
+      ],
+      "original_text": "So why don't I ask them what helped them succeed and pass it on to kids?",
+      "translated_text": "Vậy tại sao tôi không hỏi họ điều gì đã giúp họ thành công và truyền lại cho trẻ em?"
+    },
+    {
+      "timestamp": [
+        61.4,
+        78.16
+      ],
+      "original_text": "So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money.",
+      "translated_text": "Chúng ta ở đây, 7 năm sau, 5 trăm cuộc phỏng vấn sau đó, và tôi sẽ kể cho các bạn nghe điều gì thực sự dẫn đến thành công và làm cho Ted trở thành trò chơi. và điều đầu tiên là niềm đam mê giải trí nói rằng tôi được thúc đẩy bởi đam mê của tôi. Tedsters làm điều đó vì tình yêu, họ không làm điều đó vì tiền."
+    },
+    {
+      "timestamp": [
+        78.16,
+        85.76
+      ],
+      "original_text": "Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway.",
+      "translated_text": "Caroltta nói rằng tôi sẽ trả tiền cho ai đó để làm những gì tôi làm điều thú vị là nếu bạn làm điều đó vì tình yêu, tiền sẽ đến."
+    },
+    {
+      "timestamp": [
+        85.76,
+        88.96
+      ],
+      "original_text": "Work, Rupert Murdoch said to me, it's all hard work.",
+      "translated_text": "Làm việc, Metro Murdoch nói với tôi, đó là tất cả các công việc khó khăn."
+    },
+    {
+      "timestamp": [
+        88.96,
+        92.0
+      ],
+      "original_text": "Nothing comes easily, but I have a lot of fun.",
+      "translated_text": "Không có gì dễ dàng xảy ra, nhưng tôi có rất nhiều niềm vui."
+    },
+    {
+      "timestamp": [
+        92.0,
+        94.24
+      ],
+      "original_text": "Did he say fun, Rupert?",
+      "translated_text": "Anh ta có nói vui không?"
+    },
+    {
+      "timestamp": [
+        94.24,
+        95.08
+      ],
+      "original_text": "Yes.",
+      "translated_text": "Có."
+    },
+    {
+      "timestamp": [
+        96.56,
+        99.32
+      ],
+      "original_text": "Tests just do have fun working and they work hard.",
+      "translated_text": "Thử nghiệm chỉ có làm việc vui vẻ và làm việc chăm chỉ."
+    },
+    {
+      "timestamp": [
+        99.32,
+        102.52
+      ],
+      "original_text": "I figured they're not workaholics, they're work of frolics.",
+      "translated_text": "Tôi cho rằng chúng không phải là những người tham công tiếc việc, chúng là những công việc của những người dễ bị tổn thương."
+    },
+    {
+      "timestamp": [
+        102.52,
+        104.36
+      ],
+      "original_text": "Good.",
+      "translated_text": "Tốt."
+    },
+    {
+      "timestamp": [
+        107.64,
+        126.0
+      ],
+      "original_text": "Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push.",
+      "translated_text": "Alex Garten nói rằng để thành công, hãy đặt cái mũi của bạn vào một cái gì đó và trở nên tốt hơn vào nó. không có phép thuật, nó là luyện tập, luyện tập, và nó là tập trung. và nó là tập trung Natha Jou nói với tôi, tôi nghĩ tất cả phải tập trung vào bản thân vào một thứ. và nhấn mạnh vào."
+    },
+    {
+      "timestamp": [
+        126.0,
+        128.0
+      ],
+      "original_text": "You've got to push through shyness and self-doubt.",
+      "translated_text": "Bạn phải vượt qua sự nhút nhát và tự mãn."
+    },
+    {
+      "timestamp": [
+        128.0,
+        131.0
+      ],
+      "original_text": "Goldie Hahn says, I always had self-doubts.",
+      "translated_text": "Cô ấy nói, tôi luôn có cảm giác tự mãn."
+    },
+    {
+      "timestamp": [
+        131.0,
+        133.0
+      ],
+      "original_text": "I wasn't good enough, I wasn't smart enough.",
+      "translated_text": "Tôi không đủ giỏi, tôi không đủ thông minh."
+    },
+    {
+      "timestamp": [
+        133.0,
+        135.0
+      ],
+      "original_text": "I didn't think I'd make it.",
+      "translated_text": "Tôi không nghĩ là tôi sẽ làm được."
+    },
+    {
+      "timestamp": [
+        135.0,
+        139.0
+      ],
+      "original_text": "Now, it's not always easy to push yourself, and that's why they invented mothers.",
+      "translated_text": "Không phải lúc nào cũng dễ dàng để thúc đẩy bản thân, và đó là lý do tại sao họ phát minh ra những người mẹ."
+    },
+    {
+      "timestamp": [
+        139.0,
+        143.0
+      ],
+      "original_text": "Frank Geary.",
+      "translated_text": "- Cảnh sát liên bang."
+    },
+    {
+      "timestamp": [
+        143.0,
+        147.0
+      ],
+      "original_text": "Frank Geary said to me, my mother pushed me.",
+      "translated_text": "Frank nói với tôi, mẹ tôi đã yêu tôi."
+    },
+    {
+      "timestamp": [
+        147.0,
+        148.0
+      ],
+      "original_text": "Serve.",
+      "translated_text": "- Tôi xin lỗi."
+    },
+    {
+      "timestamp": [
+        148.0,
+        153.0
+      ],
+      "original_text": "Sure, when Newland says it was a privilege to serve as a doctor.",
+      "translated_text": "Chắc chắn, khi Newland nói rằng phụng sự với tư cách là bác sĩ là một đặc ân."
+    },
+    {
+      "timestamp": [
+        153.0,
+        158.0
+      ],
+      "original_text": "Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself.",
+      "translated_text": "Rất nhiều đứa trẻ nói với tôi rằng chúng muốn trở thành triệu phú, và điều đầu tiên tôi nói với chúng là, được rồi, bạn không thể tự phục vụ bản thân."
+    },
+    {
+      "timestamp": [
+        158.0,
+        164.0
+      ],
+      "original_text": "You've got to serve others something of value, because that's the way people really get rich.",
+      "translated_text": "Bạn phải phục vụ người khác một cái gì đó giá trị, bởi vì đó là cách mà người ta thực sự giàu có."
+    },
+    {
+      "timestamp": [
+        164.0,
+        168.04
+      ],
+      "original_text": "Ideas. Tedster Bill Gates says, I had an idea.",
+      "translated_text": "Có. Teds Gates nói, tôi có một ý tưởng."
+    },
+    {
+      "timestamp": [
+        168.06,
+        176.08
+      ],
+      "original_text": "Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas.",
+      "translated_text": "Việc thành lập công ty phần mềm vi mô đầu tiên, tôi cho rằng đó là một ý tưởng khá hay và không có phép thuật để sáng tạo trong việc đưa ra những ý tưởng."
+    },
+    {
+      "timestamp": [
+        176.1,
+        180.12
+      ],
+      "original_text": "It's just doing some very simple things. And I give lots of evidence.",
+      "translated_text": "Và tôi cung cấp rất nhiều bằng chứng."
+    },
+    {
+      "timestamp": [
+        180.14,
+        185.6
+      ],
+      "original_text": "Persist. Joe Krauss says persistence is the number one reason for our success.",
+      "translated_text": "Nghe nói \"cái giá trị\" là lý do số 1 cho sự thành công của chúng ta."
+    },
+    {
+      "timestamp": [
+        185.6,
+        187.2
+      ],
+      "original_text": "You got to persist through failure.",
+      "translated_text": "Bạn phải bền bỉ vượt qua sự thất bại."
+    },
+    {
+      "timestamp": [
+        187.2,
+        192.24
+      ],
+      "original_text": "You got to persist through crap, which of course means criticism, rejection, assholes, and pressure.",
+      "translated_text": "Bạn phải bền bỉ trải qua những chuyện tào lao, tất nhiên có nghĩa là chỉ trích, từ chối, áp lực và áp lực."
+    },
+    {
+      "timestamp": [
+        192.24,
+        199.18
+      ],
+      "original_text": "So the big answer to this question is simple.",
+      "translated_text": "Câu trả lời lớn cho câu hỏi này là đơn giản."
+    },
+    {
+      "timestamp": [
+        199.18,
+        202.54
+      ],
+      "original_text": "Pay 4,000 bucks and come to TED.",
+      "translated_text": "Trả $ $100 và tới TED."
+    },
+    {
+      "timestamp": [
+        202.54,
+        208.88
+      ],
+      "original_text": "Or failing that, do the eight things, and trust me, these are the big eight things that lead to success.",
+      "translated_text": "Hoặc thất bại, làm 8 điều, và tin tôi đi, đây là 8 điều lớn dẫn đến thành công."
+    },
+    {
+      "timestamp": [
+        208.88,
+        211.44
+      ],
+      "original_text": "Thank you, Tedsters, for all your interview.",
+      "translated_text": "Cảm ơn, Tedsters, cho buổi phỏng vấn của các bạn."
+    }
+  ],
+  "metadata": {
+    "original_language": "en",
+    "target_language": "vi",
+    "inference_time": 9.1260507106781,
+    "model": "openai/whisper-small",
+    "context_aware": true
+  }
+}

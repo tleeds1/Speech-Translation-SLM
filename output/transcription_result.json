@@ -1,0 +1,799 @@
+{
+  "text": "This is really a two-hour presentation I give to high school students cut down to three minutes. And it all started one day on a plane on my way to Ted seven years ago. And in the seat next to me was a high school student, a teenager, and she came from a really poor family. And she wanted to make something of her life. And she asked me a simple little question. She said, what leads to success? And I felt really badly because I couldn't give her a good answer. So I get off the plane and I come to Ted. And I think, geez, I'm in the middle of a room of successful people. So why don't I ask them what helped them succeed and pass it on to kids? So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money. Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway. Work, Rupert Murdoch said to me, it's all hard work. Nothing comes easily, but I have a lot of fun. Did he say fun, Rupert? Yes. Tests just do have fun working and they work hard. I figured they're not workaholics, they're work of frolics. Good. Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push. You've got to push through shyness and self-doubt. Goldie Hahn says, I always had self-doubts. I wasn't good enough, I wasn't smart enough. I didn't think I'd make it. Now, it's not always easy to push yourself, and that's why they invented mothers. Frank Geary. Frank Geary said to me, my mother pushed me. Serve. Sure, when Newland says it was a privilege to serve as a doctor. Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself. You've got to serve others something of value, because that's the way people really get rich. Ideas. Tedster Bill Gates says, I had an idea. Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas. It's just doing some very simple things. And I give lots of evidence. Persist. Joe Krauss says persistence is the number one reason for our success. You got to persist through failure. You got to persist through crap, which of course means criticism, rejection, assholes, and pressure. So the big answer to this question is simple. Pay 4, 000 bucks and come to TED. Or failing that, do the eight things, and trust me, these are the big eight things that lead to success. Thank you, Tedsters, for all your interview.",
+  "metadata": {
+    "text": "This is really a two-hour presentation I give to high school students cut down to three minutes. And it all started one day on a plane on my way to Ted seven years ago. And in the seat next to me was a high school student, a teenager, and she came from a really poor family. And she wanted to make something of her life. And she asked me a simple little question. She said, what leads to success? And I felt really badly because I couldn't give her a good answer. So I get off the plane and I come to Ted. And I think, geez, I'm in the middle of a room of successful people. So why don't I ask them what helped them succeed and pass it on to kids? So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money. Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway. Work, Rupert Murdoch said to me, it's all hard work. Nothing comes easily, but I have a lot of fun. Did he say fun, Rupert? Yes. Tests just do have fun working and they work hard. I figured they're not workaholics, they're work of frolics. Good. Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push. You've got to push through shyness and self-doubt. Goldie Hahn says, I always had self-doubts. I wasn't good enough, I wasn't smart enough. I didn't think I'd make it. Now, it's not always easy to push yourself, and that's why they invented mothers. Frank Geary. Frank Geary said to me, my mother pushed me. Serve. Sure, when Newland says it was a privilege to serve as a doctor. Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself. You've got to serve others something of value, because that's the way people really get rich. Ideas. Tedster Bill Gates says, I had an idea. Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas. It's just doing some very simple things. And I give lots of evidence. Persist. Joe Krauss says persistence is the number one reason for our success. You got to persist through failure. You got to persist through crap, which of course means criticism, rejection, assholes, and pressure. So the big answer to this question is simple. Pay 4,000 bucks and come to TED. Or failing that, do the eight things, and trust me, these are the big eight things that lead to success. Thank you, Tedsters, for all your interview.",
+    "language": "en",
+    "chunks": [
+      {
+        "text": "This is really a two-hour presentation I give to high school students cut down to three minutes.",
+        "timestamp": [
+          20.4,
+          30.0
+        ],
+        "duration_fixed": true,
+        "context_before": "",
+        "context_after": "And it all started one day on a plane on my way to Ted seven years ago."
+      },
+      {
+        "text": "And it all started one day on a plane on my way to Ted seven years ago.",
+        "timestamp": [
+          30.0,
+          33.76
+        ],
+        "duration_fixed": false,
+        "context_before": "This is really a two-hour presentation I give to high school students cut down to three minutes.",
+        "context_after": "And in the seat next to me was a high school student, a teenager, and she came from a really poor family."
+      },
+      {
+        "text": "And in the seat next to me was a high school student, a teenager, and she came from a really poor family.",
+        "timestamp": [
+          33.76,
+          40.48
+        ],
+        "duration_fixed": false,
+        "context_before": "And it all started one day on a plane on my way to Ted seven years ago.",
+        "context_after": "And she wanted to make something of her life."
+      },
+      {
+        "text": "And she wanted to make something of her life.",
+        "timestamp": [
+          40.48,
+          43.0
+        ],
+        "duration_fixed": false,
+        "context_before": "And in the seat next to me was a high school student, a teenager, and she came from a really poor family.",
+        "context_after": "And she asked me a simple little question. She said, what leads to success?"
+      },
+      {
+        "text": "And she asked me a simple little question. She said, what leads to success?",
+        "timestamp": [
+          43.0,
+          46.8
+        ],
+        "duration_fixed": false,
+        "context_before": "And she wanted to make something of her life.",
+        "context_after": "And I felt really badly because I couldn't give her a good answer."
+      },
+      {
+        "text": "And I felt really badly because I couldn't give her a good answer.",
+        "timestamp": [
+          46.8,
+          50.4
+        ],
+        "duration_fixed": false,
+        "context_before": "And she asked me a simple little question. She said, what leads to success?",
+        "context_after": "So I get off the plane and I come to Ted."
+      },
+      {
+        "text": "So I get off the plane and I come to Ted.",
+        "timestamp": [
+          50.4,
+          52.6
+        ],
+        "duration_fixed": false,
+        "context_before": "And I felt really badly because I couldn't give her a good answer.",
+        "context_after": "And I think, geez, I'm in the middle of a room of successful people."
+      },
+      {
+        "text": "And I think, geez, I'm in the middle of a room of successful people.",
+        "timestamp": [
+          52.6,
+          56.6
+        ],
+        "duration_fixed": false,
+        "context_before": "So I get off the plane and I come to Ted.",
+        "context_after": "So why don't I ask them what helped them succeed and pass it on to kids?"
+      },
+      {
+        "text": "So why don't I ask them what helped them succeed and pass it on to kids?",
+        "timestamp": [
+          56.6,
+          61.4
+        ],
+        "duration_fixed": false,
+        "context_before": "And I think, geez, I'm in the middle of a room of successful people.",
+        "context_after": "So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money."
+      },
+      {
+        "text": "So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money.",
+        "timestamp": [
+          61.4,
+          78.16
+        ],
+        "duration_fixed": false,
+        "context_before": "So why don't I ask them what helped them succeed and pass it on to kids?",
+        "context_after": "Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway."
+      },
+      {
+        "text": "Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway.",
+        "timestamp": [
+          78.16,
+          85.76
+        ],
+        "duration_fixed": false,
+        "context_before": "So here we are, seven years, five hundred interviews later, and I'm going to tell you what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money.",
+        "context_after": "Work, Rupert Murdoch said to me, it's all hard work."
+      },
+      {
+        "text": "Work, Rupert Murdoch said to me, it's all hard work.",
+        "timestamp": [
+          85.76,
+          88.96
+        ],
+        "duration_fixed": false,
+        "context_before": "Carol Coletta says I would pay someone to do what I do. The interesting thing is if you do it for love, the money comes anyway.",
+        "context_after": "Nothing comes easily, but I have a lot of fun."
+      },
+      {
+        "text": "Nothing comes easily, but I have a lot of fun.",
+        "timestamp": [
+          88.96,
+          92.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Work, Rupert Murdoch said to me, it's all hard work.",
+        "context_after": "Did he say fun, Rupert?"
+      },
+      {
+        "text": "Did he say fun, Rupert?",
+        "timestamp": [
+          92.0,
+          94.24
+        ],
+        "duration_fixed": false,
+        "context_before": "Nothing comes easily, but I have a lot of fun.",
+        "context_after": "Yes."
+      },
+      {
+        "text": "Yes.",
+        "timestamp": [
+          94.24,
+          95.08
+        ],
+        "duration_fixed": false,
+        "context_before": "Did he say fun, Rupert?",
+        "context_after": "Tests just do have fun working and they work hard."
+      },
+      {
+        "text": "Tests just do have fun working and they work hard.",
+        "timestamp": [
+          96.56,
+          99.32
+        ],
+        "duration_fixed": false,
+        "context_before": "Yes.",
+        "context_after": "I figured they're not workaholics, they're work of frolics."
+      },
+      {
+        "text": "I figured they're not workaholics, they're work of frolics.",
+        "timestamp": [
+          99.32,
+          102.52
+        ],
+        "duration_fixed": false,
+        "context_before": "Tests just do have fun working and they work hard.",
+        "context_after": "Good."
+      },
+      {
+        "text": "Good.",
+        "timestamp": [
+          102.52,
+          104.36
+        ],
+        "duration_fixed": false,
+        "context_before": "I figured they're not workaholics, they're work of frolics.",
+        "context_after": "Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push."
+      },
+      {
+        "text": "Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push.",
+        "timestamp": [
+          107.64,
+          126.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Good.",
+        "context_after": "You've got to push through shyness and self-doubt."
+      },
+      {
+        "text": "You've got to push through shyness and self-doubt.",
+        "timestamp": [
+          126.0,
+          128.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice, practice, practice. And it's focused. Norma Jouison said to me, I think it all has to do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically, mentally, you've got to push, push, push.",
+        "context_after": "Goldie Hahn says, I always had self-doubts."
+      },
+      {
+        "text": "Goldie Hahn says, I always had self-doubts.",
+        "timestamp": [
+          128.0,
+          131.0
+        ],
+        "duration_fixed": false,
+        "context_before": "You've got to push through shyness and self-doubt.",
+        "context_after": "I wasn't good enough, I wasn't smart enough."
+      },
+      {
+        "text": "I wasn't good enough, I wasn't smart enough.",
+        "timestamp": [
+          131.0,
+          133.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Goldie Hahn says, I always had self-doubts.",
+        "context_after": "I didn't think I'd make it."
+      },
+      {
+        "text": "I didn't think I'd make it.",
+        "timestamp": [
+          133.0,
+          135.0
+        ],
+        "duration_fixed": false,
+        "context_before": "I wasn't good enough, I wasn't smart enough.",
+        "context_after": "Now, it's not always easy to push yourself, and that's why they invented mothers."
+      },
+      {
+        "text": "Now, it's not always easy to push yourself, and that's why they invented mothers.",
+        "timestamp": [
+          135.0,
+          139.0
+        ],
+        "duration_fixed": false,
+        "context_before": "I didn't think I'd make it.",
+        "context_after": "Frank Geary."
+      },
+      {
+        "text": "Frank Geary.",
+        "timestamp": [
+          139.0,
+          143.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Now, it's not always easy to push yourself, and that's why they invented mothers.",
+        "context_after": "Frank Geary said to me, my mother pushed me."
+      },
+      {
+        "text": "Frank Geary said to me, my mother pushed me.",
+        "timestamp": [
+          143.0,
+          147.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Frank Geary.",
+        "context_after": "Serve."
+      },
+      {
+        "text": "Serve.",
+        "timestamp": [
+          147.0,
+          148.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Frank Geary said to me, my mother pushed me.",
+        "context_after": "Sure, when Newland says it was a privilege to serve as a doctor."
+      },
+      {
+        "text": "Sure, when Newland says it was a privilege to serve as a doctor.",
+        "timestamp": [
+          148.0,
+          153.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Serve.",
+        "context_after": "Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself."
+      },
+      {
+        "text": "Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself.",
+        "timestamp": [
+          153.0,
+          158.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Sure, when Newland says it was a privilege to serve as a doctor.",
+        "context_after": "You've got to serve others something of value, because that's the way people really get rich."
+      },
+      {
+        "text": "You've got to serve others something of value, because that's the way people really get rich.",
+        "timestamp": [
+          158.0,
+          164.0
+        ],
+        "duration_fixed": false,
+        "context_before": "Now a lot of kids tell me they want to be millionaires, and the first thing I say to them is, okay, well you can't serve yourself.",
+        "context_after": "Ideas. Tedster Bill Gates says, I had an idea."
+      },
+      {
+        "text": "Ideas. Tedster Bill Gates says, I had an idea.",
+        "timestamp": [
+          164.0,
+          168.04
+        ],
+        "duration_fixed": false,
+        "context_before": "You've got to serve others something of value, because that's the way people really get rich.",
+        "context_after": "Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas."
+      },
+      {
+        "text": "Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas.",
+        "timestamp": [
+          168.06,
+          176.08
+        ],
+        "duration_fixed": false,
+        "context_before": "Ideas. Tedster Bill Gates says, I had an idea.",
+        "context_after": "It's just doing some very simple things. And I give lots of evidence."
+      },
+      {
+        "text": "It's just doing some very simple things. And I give lots of evidence.",
+        "timestamp": [
+          176.1,
+          180.12
+        ],
+        "duration_fixed": false,
+        "context_before": "Founding the first microcomputer software company. I'd say it was a pretty good idea. And there's no magic to creativity in coming up with ideas.",
+        "context_after": "Persist. Joe Krauss says persistence is the number one reason for our success."
+      },
+      {
+        "text": "Persist. Joe Krauss says persistence is the number one reason for our success.",
+        "timestamp": [
+          180.14,
+          185.6
+        ],
+        "duration_fixed": false,
+        "context_before": "It's just doing some very simple things. And I give lots of evidence.",
+        "context_after": "You got to persist through failure."
+      },
+      {
+        "text": "You got to persist through failure.",
+        "timestamp": [
+          185.6,
+          187.2
+        ],
+        "duration_fixed": false,
+        "context_before": "Persist. Joe Krauss says persistence is the number one reason for our success.",
+        "context_after": "You got to persist through crap, which of course means criticism, rejection, assholes, and pressure."
+      },
+      {
+        "text": "You got to persist through crap, which of course means criticism, rejection, assholes, and pressure.",
+        "timestamp": [
+          187.2,
+          192.24
+        ],
+        "duration_fixed": false,
+        "context_before": "You got to persist through failure.",
+        "context_after": "So the big answer to this question is simple."
+      },
+      {
+        "text": "So the big answer to this question is simple.",
+        "timestamp": [
+          192.24,
+          199.18
+        ],
+        "duration_fixed": false,
+        "context_before": "You got to persist through crap, which of course means criticism, rejection, assholes, and pressure.",
+        "context_after": "Pay 4,000 bucks and come to TED."
+      },
+      {
+        "text": "Pay 4,000 bucks and come to TED.",
+        "timestamp": [
+          199.18,
+          202.54
+        ],
+        "duration_fixed": false,
+        "context_before": "So the big answer to this question is simple.",
+        "context_after": "Or failing that, do the eight things, and trust me, these are the big eight things that lead to success."
+      },
+      {
+        "text": "Or failing that, do the eight things, and trust me, these are the big eight things that lead to success.",
+        "timestamp": [
+          202.54,
+          208.88
+        ],
+        "duration_fixed": false,
+        "context_before": "Pay 4,000 bucks and come to TED.",
+        "context_after": "Thank you, Tedsters, for all your interview."
+      },
+      {
+        "text": "Thank you, Tedsters, for all your interview.",
+        "timestamp": [
+          208.88,
+          211.44
+        ],
+        "duration_fixed": false,
+        "context_before": "Or failing that, do the eight things, and trust me, these are the big eight things that lead to success.",
+        "context_after": ""
+      }
+    ],
+    "raw_chunks": [
+      {
+        "timestamp": [
+          0.0,
+          29.0
+        ],
+        "text": " This is really a two-hour presentation I give to high school students cut down to three"
+      },
+      {
+        "timestamp": [
+          29.0,
+          30.0
+        ],
+        "text": " minutes."
+      },
+      {
+        "timestamp": [
+          30.0,
+          33.76
+        ],
+        "text": " And it all started one day on a plane on my way to Ted seven years ago."
+      },
+      {
+        "timestamp": [
+          33.76,
+          39.0
+        ],
+        "text": " And in the seat next to me was a high school student, a teenager, and she came from a really"
+      },
+      {
+        "timestamp": [
+          39.0,
+          40.48
+        ],
+        "text": " poor family."
+      },
+      {
+        "timestamp": [
+          40.48,
+          43.0
+        ],
+        "text": " And she wanted to make something of her life."
+      },
+      {
+        "timestamp": [
+          43.0,
+          46.8
+        ],
+        "text": " And she asked me a simple little question. She said, what leads to success?"
+      },
+      {
+        "timestamp": [
+          46.8,
+          50.4
+        ],
+        "text": " And I felt really badly because I couldn't give her a good answer."
+      },
+      {
+        "timestamp": [
+          50.4,
+          52.6
+        ],
+        "text": " So I get off the plane and I come to Ted."
+      },
+      {
+        "timestamp": [
+          52.6,
+          56.6
+        ],
+        "text": " And I think, geez, I'm in the middle of a room of successful people."
+      },
+      {
+        "timestamp": [
+          56.6,
+          61.4
+        ],
+        "text": " So why don't I ask them what helped them succeed and pass it on to kids?"
+      },
+      {
+        "timestamp": [
+          61.4,
+          66.1
+        ],
+        "text": " So here we are, seven years, five hundred interviews later, and I'm going to tell you"
+      },
+      {
+        "timestamp": [
+          66.1,
+          72.94
+        ],
+        "text": " what really leads to success and makes Tedsters tick. And the first thing is passion. Freeman"
+      },
+      {
+        "timestamp": [
+          72.94,
+          78.16
+        ],
+        "text": " Plummet says I'm driven by my passion. Tedsters do it for love, they don't do it for money."
+      },
+      {
+        "timestamp": [
+          78.16,
+          82.8
+        ],
+        "text": " Carol Coletta says I would pay someone to do what I do. The interesting thing is if"
+      },
+      {
+        "timestamp": [
+          82.8,
+          85.76
+        ],
+        "text": " you do it for love, the money comes anyway."
+      },
+      {
+        "timestamp": [
+          85.76,
+          88.96
+        ],
+        "text": " Work, Rupert Murdoch said to me, it's all hard work."
+      },
+      {
+        "timestamp": [
+          88.96,
+          92.0
+        ],
+        "text": " Nothing comes easily, but I have a lot of fun."
+      },
+      {
+        "timestamp": [
+          92.0,
+          94.24
+        ],
+        "text": " Did he say fun, Rupert?"
+      },
+      {
+        "timestamp": [
+          94.24,
+          95.08
+        ],
+        "text": " Yes."
+      },
+      {
+        "timestamp": [
+          96.56,
+          99.32
+        ],
+        "text": " Tests just do have fun working and they work hard."
+      },
+      {
+        "timestamp": [
+          99.32,
+          100.96
+        ],
+        "text": " I figured they're not workaholics,"
+      },
+      {
+        "timestamp": [
+          100.96,
+          102.52
+        ],
+        "text": " they're work of frolics."
+      },
+      {
+        "timestamp": [
+          102.52,
+          104.36
+        ],
+        "text": " Good."
+      },
+      {
+        "timestamp": [
+          107.64,
+          111.96
+        ],
+        "text": " Alex Garten says says to be successful, put your nose down in something and get damn good at it. There's no magic, it's practice,"
+      },
+      {
+        "timestamp": [
+          111.96,
+          116.36
+        ],
+        "text": " practice, practice. And it's focused. Norma Jouison said to me, I think it all has to"
+      },
+      {
+        "timestamp": [
+          116.36,
+          123.52
+        ],
+        "text": " do with focusing yourself on one thing. And push. David Gallo says push yourself. Physically,"
+      },
+      {
+        "timestamp": [
+          123.52,
+          126.0
+        ],
+        "text": " mentally, you've got to push, push, push."
+      },
+      {
+        "timestamp": [
+          126.0,
+          128.0
+        ],
+        "text": " You've got to push through shyness and self-doubt."
+      },
+      {
+        "timestamp": [
+          128.0,
+          131.0
+        ],
+        "text": " Goldie Hahn says, I always had self-doubts."
+      },
+      {
+        "timestamp": [
+          131.0,
+          133.0
+        ],
+        "text": " I wasn't good enough, I wasn't smart enough."
+      },
+      {
+        "timestamp": [
+          133.0,
+          135.0
+        ],
+        "text": " I didn't think I'd make it."
+      },
+      {
+        "timestamp": [
+          135.0,
+          137.0
+        ],
+        "text": " Now, it's not always easy to push yourself,"
+      },
+      {
+        "timestamp": [
+          137.0,
+          139.0
+        ],
+        "text": " and that's why they invented mothers."
+      },
+      {
+        "timestamp": [
+          139.0,
+          143.0
+        ],
+        "text": " Frank Geary."
+      },
+      {
+        "timestamp": [
+          143.0,
+          147.0
+        ],
+        "text": " Frank Geary said to me, my mother pushed me."
+      },
+      {
+        "timestamp": [
+          147.0,
+          148.0
+        ],
+        "text": " Serve."
+      },
+      {
+        "timestamp": [
+          148.0,
+          153.0
+        ],
+        "text": " Sure, when Newland says it was a privilege to serve as a doctor."
+      },
+      {
+        "timestamp": [
+          153.0,
+          156.0
+        ],
+        "text": " Now a lot of kids tell me they want to be millionaires, and the first thing I say to"
+      },
+      {
+        "timestamp": [
+          156.0,
+          158.0
+        ],
+        "text": " them is, okay, well you can't serve yourself."
+      },
+      {
+        "timestamp": [
+          158.0,
+          164.0
+        ],
+        "text": " You've got to serve others something of value, because that's the way people really get rich."
+      },
+      {
+        "timestamp": [
+          164.0,
+          168.04
+        ],
+        "text": " Ideas. Tedster Bill Gates says, I had an idea."
+      },
+      {
+        "timestamp": [
+          168.06,
+          172.06
+        ],
+        "text": " Founding the first microcomputer software company. I'd say it was a pretty good"
+      },
+      {
+        "timestamp": [
+          172.08,
+          176.08
+        ],
+        "text": " idea. And there's no magic to creativity in coming up with ideas."
+      },
+      {
+        "timestamp": [
+          176.1,
+          180.12
+        ],
+        "text": " It's just doing some very simple things. And I give lots of evidence."
+      },
+      {
+        "timestamp": [
+          180.14,
+          184.16
+        ],
+        "text": " Persist. Joe Krauss says persistence is the number one reason"
+      },
+      {
+        "timestamp": [
+          184.18,
+          185.6
+        ],
+        "text": " for our success."
+      },
+      {
+        "timestamp": [
+          185.6,
+          187.2
+        ],
+        "text": " You got to persist through failure."
+      },
+      {
+        "timestamp": [
+          187.2,
+          188.94
+        ],
+        "text": " You got to persist through crap,"
+      },
+      {
+        "timestamp": [
+          188.94,
+          192.24
+        ],
+        "text": " which of course means criticism, rejection, assholes, and pressure."
+      },
+      {
+        "timestamp": [
+          192.24,
+          199.18
+        ],
+        "text": " So the big answer to this question is simple."
+      },
+      {
+        "timestamp": [
+          199.18,
+          202.54
+        ],
+        "text": " Pay 4,000 bucks and come to TED."
+      },
+      {
+        "timestamp": [
+          202.54,
+          207.56
+        ],
+        "text": " Or failing that, do the eight things, and trust me, these are the big eight things that lead"
+      },
+      {
+        "timestamp": [
+          207.56,
+          208.88
+        ],
+        "text": " to success."
+      },
+      {
+        "timestamp": [
+          208.88,
+          211.44
+        ],
+        "text": " Thank you, Tedsters, for all your interview."
+      }
+    ],
+    "inference_time": 12.95946979522705,
+    "model": "openai/whisper-small"
+  },
+  "input_file": "test/test1.mp3"
+}
